@@ -1,0 +1,84 @@
+              /* * {
+          margin: 0%;
+          padding: 0%;
+      } */
+              
+              body {
+                  background-color: white;
+              }
+              
+              #heading {
+                  background-color: #081b31;
+                  color: white;
+                  display: flex;
+                  justify-content: center;
+                  align-items: center;
+                  margin-bottom: 50px;
+                  height: 5rem;
+              }
+              
+              .choices {
+                  display: flex;
+                  justify-content: center;
+                  gap: 20px;
+              }
+              
+              .choice {
+                  height: 160px;
+                  width: 160px;
+                  border-radius: 50%;
+                  display: flex;
+                  justify-content: center;
+                  align-items: center;
+              }
+              
+              .choice:hover {
+                  /* opacity: 0.5; */
+                  cursor: pointer;
+                  background-color: #081b31;
+              }
+              
+              .choice img {
+                  height: 150px;
+                  width: 150px;
+                  object-fit: cover;
+                  border-radius: 50%;
+              }
+              
+              .score-board {
+                  display: flex;
+                  justify-content: center;
+                  align-items: center;
+                  font-size: 2rem;
+                  margin-top: 1rem;
+                  gap: 5rem;
+                  /* flex-wrap: wrap; */
+                  /* gap: 30Px; */
+              }
+              
+              .score {
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  flex-direction: column;
+              }
+              
+              #user-score,
+              #comp-score {
+                  font-size: 4rem;
+              }
+              
+              .msg-container {
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+              }
+              
+              #msg {
+                  background-color: #081b31;
+                  color: white;
+                  display: inline;
+                  padding: 1rem;
+                  font-size: 2rem;
+                  border-radius: 10px;
+              }
